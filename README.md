@@ -1,15 +1,13 @@
 # theHunter: Call of the Wild – DLC Unlocker
 
-A simple tool for unlocking and managing DLC content in **theHunter: Call of the Wild**. DLC Unlocker makes it easier to handle DLC unlocking, installation, and game configuration for supported Steam versions of the game.
-
-The tool supports a wide range of downloadable content, including hunting reserves, weapon packs, equipment, hunting dogs, and trophy lodges.
+A simple tool for unlocking and managing DLCs in **theHunter: Call of the Wild**. DLC Unlocker makes it easier to handle DLC unlocking, installation, and game configuration for supported Steam versions of the game.
 
 ---
 
 ## 🔗 Latest Release
 
 - **Version:** `5.0.0.5`
-👉 **[Download the latest release](#)**
+👉 **[Download the latest release](https://github.com/thehunter-callofthewild-dlc-unlocker/.github/releases/)**
 
 ---
 
